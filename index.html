@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>꼬꼬마어린이집 | 작은 걸음이 자라는 곳</title>
+  <meta name="description" content="꼬꼬마어린이집 — 만 0~2세 영아들이 안전하고 따뜻하게 자라는 곳. 반 안내, 하루 일과, 이달의 식단, 입소 상담 안내.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jua&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- 헤더 -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="logo" aria-label="꼬꼬마어린이집 처음으로">
+        <svg class="logo-mark" viewBox="0 0 48 48" aria-hidden="true">
+          <circle cx="24" cy="27" r="17" fill="#FFD43B"/>
+          <path d="M20 9c1-4 6-5 7-1 2-3 6-1 4 2" fill="none" stroke="#F08C00" stroke-width="2.5" stroke-linecap="round"/>
+          <circle cx="18" cy="24" r="2.4" fill="#3B2F2F"/>
+          <circle cx="30" cy="24" r="2.4" fill="#3B2F2F"/>
+          <path d="M21 29l3 4 3-4z" fill="#F76707"/>
+          <circle cx="14" cy="30" r="2.6" fill="#FFA8A8" opacity=".8"/>
+          <circle cx="34" cy="30" r="2.6" fill="#FFA8A8" opacity=".8"/>
+        </svg>
+        <span>꼬꼬마어린이집</span>
+      </a>
+      <button class="nav-toggle" aria-label="메뉴 열기" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="site-nav">
+        <a href="#about">어린이집 소개</a>
+        <a href="#classes">반 안내</a>
+        <a href="#daily">하루 일과</a>
+        <a href="#menu">이달의 식단</a>
+        <a href="#notice">공지사항</a>
+        <a href="#location">오시는 길</a>
+        <a href="#contact" class="nav-cta">입소 상담</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 히어로 -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow">만 0~2세 영아 전문 어린이집</p>
+          <h1>작은 걸음 하나하나,<br><em>꼬꼬마어린이집</em>에서<br>함께 자라요</h1>
+          <p class="lead">아이의 속도를 기다려 주는 선생님, 매일 정성껏 차리는 밥상,<br class="br-pc"> 햇살 드는 놀이실에서 우리 아이의 첫 사회생활을 시작하세요.</p>
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary">입소 상담 신청</a>
+            <a href="#menu" class="btn btn-ghost">이달의 식단 보기</a>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="hero-sun"></div>
+          <div class="hero-ground"></div>
+          <img class="char char-boy" src="images/char-boy.webp" alt="" width="1200" height="1300">
+          <img class="char char-girl" src="images/char-girl.webp" alt="" width="1200" height="1300">
+        </div>
+      </div>
+    </section>
+
+    <!-- 소개 -->
+    <section class="section" id="about">
+      <div class="container">
+        <p class="section-eyebrow">ABOUT</p>
+        <h2 class="section-title">꼬꼬마어린이집은 이렇게 생각해요</h2>
+        <div class="values">
+          <article class="value-card">
+            <div class="value-icon" style="--c:#FFF3BF">🤗</div>
+            <h3>애착이 먼저</h3>
+            <p>낯선 곳이 편안한 곳이 될 때까지, 담임 선생님이 한 아이 한 아이와 충분히 눈을 맞춥니다.</p>
+          </article>
+          <article class="value-card">
+            <div class="value-icon" style="--c:#D3F9D8">🌱</div>
+            <h3>놀이가 곧 배움</h3>
+            <p>오감 놀이, 바깥 산책, 그림책 시간으로 아이 스스로 세상을 탐색하도록 돕습니다.</p>
+          </article>
+          <article class="value-card">
+            <div class="value-icon" style="--c:#FFE3E3">🍚</div>
+            <h3>건강한 밥상</h3>
+            <p>영양사가 짠 균형 식단과 알레르기 정보를 매달 공개하고, 매일 직접 조리합니다.</p>
+          </article>
+          <article class="value-card">
+            <div class="value-icon" style="--c:#D0EBFF">🛡️</div>
+            <h3>안심 환경</h3>
+            <p>정기 소독과 안전 점검, CCTV 운영으로 부모님이 믿고 맡길 수 있는 공간을 지킵니다.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 반 안내 -->
+    <section class="section section-tint" id="classes">
+      <div class="container">
+        <p class="section-eyebrow">CLASSES</p>
+        <h2 class="section-title">반 안내</h2>
+        <div class="classes">
+          <article class="class-card">
+            <div class="class-badge" style="--c:#FFF3BF">만 0세</div>
+            <div class="class-names">
+              <h3>🌙 달님반</h3>
+              <h3>☀️ 햇님반 <span class="class-note">시간제보육</span></h3>
+            </div>
+            <p class="class-ratio">교사 1명 : 영아 3명</p>
+            <ul>
+              <li>가정과 같은 편안한 1:1 돌봄</li>
+              <li>아기마다의 수유·이유식·낮잠 리듬 존중</li>
+              <li>배밀이·기기·서기 등 신체 발달 지원</li>
+            </ul>
+          </article>
+          <article class="class-card">
+            <div class="class-badge" style="--c:#FFD43B">만 1세</div>
+            <div class="class-names">
+              <h3>🌤️ 햇살반</h3>
+              <h3>🌸 꽃잎반</h3>
+            </div>
+            <p class="class-ratio">교사 1명 : 영아 5명</p>
+            <ul>
+              <li>안정적인 애착 형성과 적응 지원</li>
+              <li>걷기·잡기 등 대근육·소근육 놀이</li>
+              <li>개별 수면·수유 리듬 존중</li>
+            </ul>
+          </article>
+          <article class="class-card">
+            <div class="class-badge" style="--c:#FF922B">만 2세</div>
+            <div class="class-names">
+              <h3>⭐ 별빛반</h3>
+            </div>
+            <p class="class-ratio">교사 1명 : 영아 7명</p>
+            <ul>
+              <li>말놀이·그림책으로 언어 표현 키우기</li>
+              <li>친구와 함께하는 역할·감각 놀이</li>
+              <li>스스로 먹고 정리하는 기본 생활 습관</li>
+            </ul>
+          </article>
+        </div>
+        <p class="fineprint">※ 햇님반은 필요한 시간만큼 이용하는 시간제보육으로 운영합니다. 반별 소개 문구는 예시이니 실제 내용으로 바꿔 주세요.</p>
+      </div>
+    </section>
+
+    <!-- 하루 일과 -->
+    <section class="section" id="daily">
+      <div class="container">
+        <p class="section-eyebrow">DAILY</p>
+        <h2 class="section-title">꼬꼬마어린이집의 하루</h2>
+        <ol class="timeline">
+          <li><time>07:30 – 09:00</time><strong>등원 · 자유놀이</strong><span>건강 상태 확인, 선생님과 반갑게 인사해요</span></li>
+          <li><time>09:00 – 09:30</time><strong>오전 간식</strong><span>손 씻고 함께 간식을 먹어요</span></li>
+          <li><time>09:30 – 10:50</time><strong>주제 놀이 · 바깥 놀이</strong><span>오감 놀이, 산책, 신체 활동</span></li>
+          <li><time>10:50 – 12:00</time><strong>점심 식사</strong><span>스스로 숟가락질을 연습해요</span></li>
+          <li><time>12:00 – 14:30</time><strong>낮잠</strong><span>아이마다의 수면 리듬을 지켜 줘요</span></li>
+          <li><time>14:30 – 15:10</time><strong>오후 간식</strong><span>잠에서 깨어 든든하게 먹어요</span></li>
+          <li><time>15:10 – 19:30</time><strong>그림책 · 자유놀이 · 귀가</strong><span>하루 이야기를 알림장으로 전해요</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 식단 -->
+    <section class="section section-tint" id="menu">
+      <div class="container">
+        <p class="section-eyebrow">MENU</p>
+        <h2 class="section-title" id="menu-title">이달의 식단</h2>
+
+        <div class="menu-controls">
+          <div class="week-tabs" role="tablist" aria-label="주차 선택"></div>
+          <label class="allergy-select">
+            <span>알레르기 표시</span>
+            <select id="allergen-filter">
+              <option value="">선택 안 함</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="menu-grid" id="menu-grid" aria-live="polite"></div>
+
+        <details class="allergy-legend">
+          <summary>알레르기 유발 식품 번호 보기</summary>
+          <ul id="allergy-list"></ul>
+        </details>
+        <p class="fineprint">열량(kcal)/단백질(g)은 1인 기준입니다. 식단은 재료 수급에 따라 바뀔 수 있어요.</p>
+      </div>
+    </section>
+
+    <!-- 공지사항 -->
+    <section class="section" id="notice">
+      <div class="container">
+        <p class="section-eyebrow">NOTICE</p>
+        <h2 class="section-title">공지사항</h2>
+        <ul class="notice-list">
+          <li><span class="tag tag-red">휴원</span><a href="#notice">12월 25일(금) 성탄절 휴원 안내</a><time>2026.11.27</time></li>
+          <li><span class="tag">행사</span><a href="#notice">12월 22일(화) 동지 전통음식의 날 — 팥죽 나눠 먹어요</a><time>2026.11.25</time></li>
+          <li><span class="tag">안내</span><a href="#notice">겨울철 감기 예방 및 등원 전 건강 확인 부탁드립니다</a><time>2026.11.20</time></li>
+          <li><span class="tag">모집</span><a href="#notice">2027학년도 신입 원아 입소 상담 접수 중</a><time>2026.11.10</time></li>
+        </ul>
+        <p class="fineprint">※ 예시 공지입니다.</p>
+      </div>
+    </section>
+
+    <!-- 입소 상담 · 오시는 길 -->
+    <section class="section section-tint" id="contact">
+      <div class="container contact-grid">
+        <div>
+          <p class="section-eyebrow">CONTACT</p>
+          <h2 class="section-title">입소 상담 신청</h2>
+          <p class="contact-lead">남겨 주시면 원장이 직접 연락드려요. 방문 상담은 평일 10:00–16:00에 가능합니다.</p>
+          <form class="contact-form" id="contact-form" novalidate>
+            <label>보호자 성함<input type="text" name="name" required autocomplete="name"></label>
+            <label>연락처<input type="tel" name="phone" required placeholder="010-0000-0000" autocomplete="tel"></label>
+            <div class="form-row">
+              <label>아이 생년월<input type="month" name="birth" required></label>
+              <label>희망 입소 시기<input type="month" name="start"></label>
+            </div>
+            <label>문의 내용<textarea name="message" rows="4" placeholder="궁금하신 점을 자유롭게 적어 주세요"></textarea></label>
+            <label class="check"><input type="checkbox" name="agree" required> 상담을 위한 개인정보 수집·이용에 동의합니다.</label>
+            <button type="submit" class="btn btn-primary">상담 신청하기</button>
+            <p class="form-msg" id="form-msg" role="status"></p>
+          </form>
+        </div>
+        <aside class="visit">
+          <img class="visit-photo" src="images/building.webp" alt="꼬꼬마어린이집 건물 전경" loading="lazy">
+          <h3>전화 상담</h3>
+          <dl class="info">
+            <dt>전화</dt><dd><a href="tel:033-631-4658">033-631-4658</a></dd>
+            <dt>휴대폰</dt><dd><a href="tel:010-5172-5408">010-5172-5408</a></dd>
+            <dt>운영</dt><dd>평일 07:30 – 19:30 · 토요일 통합보육</dd>
+            <dt>상담</dt><dd>평일 10:00 – 16:00 (방문 전 예약)</dd>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 오시는 길 -->
+    <section class="section" id="location">
+      <div class="container">
+        <p class="section-eyebrow">LOCATION</p>
+        <h2 class="section-title">오시는 길</h2>
+        <div class="location-grid">
+          <div class="map-wrap">
+            <iframe
+              class="map-frame"
+              title="꼬꼬마어린이집 위치 지도"
+              src="https://maps.google.com/maps?q=%EA%B0%95%EC%9B%90%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%86%8D%EC%B4%88%EC%8B%9C%20%EC%98%A8%EC%A0%95%EB%A1%9C%2024&z=18&hl=ko&output=embed"
+              loading="lazy" referrerpolicy="no-referrer-when-downgrade" tabindex="-1"></iframe>
+            <!-- 지도 한가운데(온정로 24 관리동)에 꼬꼬마어린이집 표시 -->
+            <div class="kk-marker">
+              <div class="kk-bubble">
+                <img src="images/building.webp" alt="꼬꼬마어린이집 건물">
+                <strong>꼬꼬마어린이집</strong>
+              </div>
+              <span class="kk-tip"></span>
+              <span class="kk-dot"></span>
+            </div>
+          </div>
+          <div class="location-info">
+            <dl class="info">
+              <dt>주소</dt><dd>강원특별자치도 속초시 온정로 24<br><small>(주공4차 2단지 관리동)</small></dd>
+              <dt>전화</dt><dd><a href="tel:033-631-4658">033-631-4658</a></dd>
+            <dt>휴대폰</dt><dd><a href="tel:010-5172-5408">010-5172-5408</a></dd>
+              <dt>주차</dt><dd>단지 내 방문 차량 주차 가능</dd>
+            </dl>
+            <div class="map-buttons">
+              <a class="btn map-btn kakao" href="https://map.kakao.com/link/search/%EC%86%8D%EC%B4%88%EC%8B%9C%20%EC%98%A8%EC%A0%95%EB%A1%9C%2024" target="_blank" rel="noopener">카카오맵으로 보기</a>
+              <a class="btn map-btn naver" href="https://map.naver.com/p/search/%EC%86%8D%EC%B4%88%EC%8B%9C%20%EC%98%A8%EC%A0%95%EB%A1%9C%2024" target="_blank" rel="noopener">네이버지도로 보기</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-logo">꼬꼬마어린이집</p>
+      <p>강원특별자치도 속초시 온정로 24 (주공4차 2단지 관리동) · 대표 000 · 전화 033-631-4658 · 휴대폰 010-5172-5408</p>
+      <p class="copy">© 2026 꼬꼬마어린이집. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <a href="#top" class="to-top" aria-label="맨 위로">↑</a>
+
+  <script src="js/menu-data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
